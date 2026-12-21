@@ -1,4 +1,4 @@
-# Sentinel of the Seas: Global Ocean Observations from Space <!--{ as="img" mode="hero" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80" }-->
+# Global Ocean Observations from Space <!--{ as="img" mode="hero" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80" }-->
 #### Tracking marine currents, chlorophyll blooms, and thermal anomalies with Earth observation satellites. Photo by Silas Baisch on Unsplash (https://unsplash.com/photos/K78mIU4mbKs)
 
 ## Eyes Across the Global Ocean
