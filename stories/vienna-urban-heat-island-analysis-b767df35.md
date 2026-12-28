@@ -1,4 +1,4 @@
-# Vienna Urban Heat Islands: Monitoring Heat & Cooling Dynamics <!--{ as="img" mode="hero" src="https://workspace-ui-public.gtif-at-sc.hub-otc.eox.at/api/public/share/public-4wazei3y-02/UHTM_Wien/iStock-1173256779.jpg" }-->
+# Understanding Urban Heat in Vienna <!--{ as="img" mode="hero" src="https://workspace-ui-public.gtif-at-sc.hub-otc.eox.at/api/public/share/public-4wazei3y-02/UHTM_Wien/iStock-1173256779.jpg" }-->
 #### Satellite Earth observation reveals how dense building materials retain heat across Vienna and how green infrastructure mitigates urban thermal stress. Image: iStock / OHB Digital Connect.
 
 ## Urban Microclimates & Earth Observation Monitoring
