@@ -1,4 +1,4 @@
-# Understanding Urban Heat in Vienna <!--{ as="img" mode="hero" src="https://workspace-ui-public.gtif-at-sc.hub-otc.eox.at/api/public/share/public-4wazei3y-02/UHTM_Wien/iStock-1173256779.jpg" }-->
+# Understanding Urban Heat in Vienna <!--{ as="img" mode="hero" src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Schloss_Belvedere_Sept_2020_2.jpg" }-->
 #### Dense urban fabrics trap solar radiation while green spaces provide vital natural cooling across Vienna. Exploring satellite-based heat trend monitoring from Copernicus observations. Photo from [GTIF Austria](https://gtif-austria.github.io/public-narratives/urban-heat-trend-monitor.md).
 
 ## The Urban Heat Island Effect and Earth Observation
