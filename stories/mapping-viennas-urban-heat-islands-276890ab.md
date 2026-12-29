@@ -31,6 +31,10 @@ The Danube corridor and Donauinsel act as thermal buffers and fresh-air ventilat
 #### Wienerwald: Regional Climate Regulator
 Bordering western Vienna, the Vienna Woods (Wienerwald) form the principal regional cooling reservoir, generating fresh downslope airflows that temper night-time urban heat across metropolitan districts ([ESA GTIF Programme](https://gtif.esa.int)).
 
+### <!--{ zoom=15 center=[16.3795,48.2045] animationOptions='{"duration":500}' layers='[{"type":"Tile","properties":{"id":"terrain-light","title":"Terrain Light"},"source":{"type":"WMTSCapabilities","url":"https://tiles.maps.eox.at/wmts/1.0.0/WMTSCapabilities.xml","layer":"terrain-light_3857","attributions":"<a href=\"https://maps.eox.at\" target=\"_blank\">\u00a9 Terrain Light by EOX IT Services GmbH</a>, \u00a9 <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\">OpenStreetMap</a>","crossOrigin":"anonymous"}},{"type":"Tile","properties":{"id":"climate-temperature","title":"Europe 2m Temperature & Climatology"},"source":{"type":"TileWMS","url":"https://services.sentinel-hub.com/ogc/wms/0635c213-17a1-48ee-aef7-9d1731695a54","params":{"LAYERS":"AWS_VIS_2MTEMPERATURE","TILED":true,"TRANSPARENT":true},"crossOrigin":"anonymous","attributions":"<a href=\"https://eox.at\" target=\"_blank\">Data Source</a>"}},{"type":"Vector","properties":{"id":"uhtm_wien","title":"Uhtm Wien","layerControlExpand":true,"layerControlToolsExpand":true},"source":{"type":"Vector","url":"https://workspace-ui-public.gtif-at-sc.hub-otc.eox.at/api/public/share/public-4wazei3y-02/api/public/share/public-4wazei3y-02/UHTM_Wien/UHTM_Wien.png)\\n*Figure:","format":"GeoJSON","attributions":"Connected Storage: UHTM_Wien.png)\\n*Figure:","crossOrigin":"anonymous"}}]' controls='{"Attribution":{"collapsible":true},"LoadingIndicator":{"type":"small"}}' }-->
+#### Wiener Stadtpark: Urban Oasis and Cooling Refuge
+Trees and green spaces provide shade and help reduce temperatures in urban areas. The Wiener Stadtpark acts as a vital cooling oasis in central Vienna, mitigating the urban heat island effect through tree canopies and active evapotranspiration.
+
 ## Actionable Climate Mitigation & Data Sources
 ### Actionable Urban Cooling Strategies
 Understanding intra-urban temperature variations allows municipalities to transition from reactive heat responses to proactive, targeted climate resilience planning. By pinpointing persistent microclimatic hotspots, city planners can prioritize green infrastructure investments, such as planting street trees, installing reflective or permeable surfaces, and safeguarding green ventilation corridors.
@@ -49,5 +53,6 @@ This story integrates satellite climate observations with verified municipal hea
 - Cover & Pipeline Graphics: [OHB Digital Connect GmbH / GTIF Austria](https://gtif-austria.github.io/public-narratives/urban-heat-trend-monitor.md).
 
 *This story is an AI-generated draft. Verify scientific data and satellite visualizations independently.*
+
 ## The Impact of Urban Heat on Daily Life
 High temperatures can make everyday activities such as walking, cycling and working outdoors more uncomfortable. Trees, shaded public spaces and parks can help people stay cooler during hot summer days.
