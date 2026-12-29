@@ -49,3 +49,5 @@ This story integrates satellite climate observations with verified municipal hea
 - Cover & Pipeline Graphics: [OHB Digital Connect GmbH / GTIF Austria](https://gtif-austria.github.io/public-narratives/urban-heat-trend-monitor.md).
 
 *This story is an AI-generated draft. Verify scientific data and satellite visualizations independently.*
+## The Impact of Urban Heat on Daily Life
+High temperatures can make everyday activities such as walking, cycling and working outdoors more uncomfortable. Trees, shaded public spaces and parks can help people stay cooler during hot summer days.
